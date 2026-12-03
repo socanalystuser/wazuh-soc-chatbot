@@ -1,3 +1,4 @@
+cat > ~/wazuh-soc-chatbot/indexer_client.py <<'PY'
 import os
 import requests
 from dotenv import load_dotenv
