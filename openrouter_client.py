@@ -1,3 +1,4 @@
+cat > ~/wazuh-soc-chatbot/openrouter_client.py <<'PY'
 import os
 import requests
 from dotenv import load_dotenv
